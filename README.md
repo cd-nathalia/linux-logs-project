@@ -1,4 +1,4 @@
-# linux-logs-project
+# Linux Logs Project
 
 Purpose
 -------
